@@ -1,1 +1,13 @@
 
+<!-- DET-003: Critical File Integrity Change (T1565.001) -->
+<!-- Triggers Level 10 when sensitive system or backend files are modified -->
+<group name="local,syscheck,pci_dss_11.5,">
+  <rule id="100103" level="10">
+    <if_sid>550</if_sid>
+    <match>/etc/ssh/sshd_config|/etc/passwd|/var/www/</match>
+    <description>Custom: Critical system or backend file modified - verify against deployment window</description>
+    <mitre>
+      <id>T1565.001</id>
+    </mitre>
+  </rule>
+</group>
