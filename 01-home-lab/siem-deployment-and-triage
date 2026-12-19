@@ -41,7 +41,7 @@ To prevent critical events from sitting unnoticed in a dashboard, we built an au
 Once live, I monitored incoming **Level 8+ alerts** to distinguish genuine threats from benign engineering activity:
 * **Recurring Noise Pattern:** Deployments, code pushes, and commits periodically triggered high-severity alerts (e.g., file integrity or system state changes).
 * **Triage Verification Process:** Cross-checked alert **timestamps and dates** against known team deployment/commit activity to confirm authorization before closing or tuning recurring alerts.
-* **Operational Lesson (Shared Service Account):** Using a single shared service account for GCP and GitHub administrative actions simplified initial access management, though it highlighted an future security tradeoff: **individual attribution and least-privilege separation** are easier to audit at scale.
+* **Operational Lesson (Shared Service Account):** Using a single shared service account for GCP and GitHub administrative actions simplified initial access management, though it highlighted a future security tradeoff: **individual attribution and least-privilege separation** are easier to audit at scale.
 
 ## 6. Key Takeaways
 * Translating compliance controls (PCI-DSS / central bank standards) into **concrete SIEM features** makes alert prioritization much clearer than turning everything on blindly.
