@@ -1,0 +1,11 @@
+CommonSecurityLog
+| where TimeGenerated > ago(15m)
+| where DeviceEventClassID in ("4001", "4002")
+    or Activity has "authentication failure"
+| summarize
+    FailedAttempts=count(),
+    Accounts=make_set(SourceUserName, 20),
+    FirstSeen=min(TimeGenerated),
+    LastSeen=max(TimeGenerated)
+  by SourceIP, Computer
+| where FailedAttempts >= 10

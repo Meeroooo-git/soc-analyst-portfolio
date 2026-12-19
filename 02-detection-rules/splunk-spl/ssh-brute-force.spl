@@ -1,0 +1,10 @@
+index=linux_logs sourcetype=linux_secure ("Failed password" OR "authentication failure")
+| bin _time span=5m
+| stats count AS failed_attempts,
+        values(account) AS accounts,
+        earliest(_time) AS first_seen,
+        latest(_time) AS last_seen
+  by src_ip, host
+| where failed_attempts >= 10
+| eval first_seen=strftime(first_seen,"%Y-%m-%dT%H:%M:%SZ")
+| eval last_seen=strftime(last_seen,"%Y-%m-%dT%H:%M:%SZ")
