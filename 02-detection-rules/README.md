@@ -1,26 +1,10 @@
-# Detection Rules
+# 02 — SIEM Detection Rules
 
-## Rule index
+Cross-platform detection rules mapped to **MITRE ATT&CK**. Each detection is implemented in **Wazuh XML**, **Splunk SPL**, and **Microsoft Sentinel KQL** to demonstrate vendor-agnostic detection logic.
 
-| Detection | Platform examples | MITRE ATT&CK |
-|---|---|---|
-| Multiple failed SSH logins | Wazuh XML, Splunk SPL, Sentinel KQL | T1110.001 - Password Guessing |
-| Suspicious web scan | Wazuh XML, Splunk SPL, Sentinel KQL | T1595.002 - Active Scanning: Vulnerability Scanning |
-| Windows privileged logon | Wazuh XML, Splunk SPL, Sentinel KQL | T1078 - Valid Accounts |
-| Encoded PowerShell command | Splunk SPL, Sentinel KQL | T1059.001 - PowerShell |
-
-## Translation conventions
-
-- Normalize source IP, host, username, timestamp, and action fields.
-- Preserve an original-event reference for analyst validation.
-- Use time windows appropriate to the environment.
-- Start with a low-noise threshold and tune against baseline behavior.
-
-## Quality checklist
-
-- [ ] Detection has a documented data source.
-- [ ] Required fields are normalized or documented.
-- [ ] ATT&CK technique is mapped accurately.
-- [ ] Test cases cover true-positive and benign cases.
-- [ ] Threshold and suppression rationale are recorded.
-- [ ] Analyst response context is linked in a playbook.
+## Rule Index
+| ID | Detection Name | MITRE ATT&CK | Wazuh XML | Splunk SPL | Sentinel KQL |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **DET-001** | SSH Brute-Force Attempt | T1110.001 | [View](./wazuh-rules/det-001-ssh-brute-force.xml) | [View](./splunk-spl/det-001-ssh-brute-force.spl) | [View](./sentinel-kql/det-001-ssh-brute-force.kql) |
+| **DET-002** | Rapid Web / API Recon (404 Burst) | T1595.001 | [View](./wazuh-rules/det-002-api-404-scan.xml) | [View](./splunk-spl/det-002-api-404-scan.spl) | [View](./sentinel-kql/det-002-api-404-scan.kql) |
+| **DET-003** | Critical File Integrity Change | T1565.001 | [View](./wazuh-rules/det-003-fim-critical-change.xml) | [View](./splunk-spl/det-003-fim-critical-change.spl) | [View](./sentinel-kql/det-003-fim-critical-change.kql) |
