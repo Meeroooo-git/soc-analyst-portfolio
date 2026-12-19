@@ -1,1 +1,7 @@
+// DET-003: Critical File Integrity Change (T1565.001)
+// Flags modifications to sensitive SSH, account, or web backend files
+index=os sourcetype=wazuh "syscheck" event_type="modified"
+| where match(path, "(/etc/ssh/sshd_config|/etc/passwd|/var/www/)")
+| table _time, agent_name, path, user, md5_after
+| sort - _time
 
