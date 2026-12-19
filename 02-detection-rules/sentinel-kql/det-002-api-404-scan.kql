@@ -1,1 +1,8 @@
+// DET-002: Rapid Web / API Reconnaissance (T1595.001)
+// Detects 20+ HTTP 404 errors from a single source IP within 1 minute
+W3CIISLog // Swap for AppServiceHTTPLogs or CommonSecurityLog based on log source
+| where scStatus == 404
+| summarize ErrorCount = count(), ProbedPaths = make_set(csUriStem, 10) by cIP, bin(TimeGenerated, 1m)
+| where ErrorCount >= 20
+| order by ErrorCount desc
 
