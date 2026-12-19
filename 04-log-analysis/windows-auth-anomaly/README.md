@@ -42,3 +42,9 @@ SecurityEvent
 - **False positive:** Activity matches documented administration or a verified user action.
 - **Suspicious:** Source or timing is uncommon and lacks an owner.
 - **Incident:** Unapproved access is confirmed or followed by malicious activity.
+
+---
+
+## Additional Lab Scenarios
+* **[Windows Authentication Anomaly (4624/4625)](./windows-auth-anomaly/README.md)** — KQL hunting query and triage framework for failed logon bursts followed by a successful login from an uncommon workstation.
+
