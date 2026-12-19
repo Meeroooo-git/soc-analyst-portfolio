@@ -1,1 +1,13 @@
 
+<!-- DET-002: Rapid Web / API Reconnaissance (T1595.001) -->
+<!-- Triggers Level 8 when 20+ HTTP 404 responses hit from the same IP within 60 seconds -->
+<group name="local,web,recon,">
+  <rule id="100102" level="8" frequency="20" timeframe="60">
+    <if_matched_sid>31101</if_matched_sid>
+    <same_source_ip />
+    <description>Custom: Possible web/API directory scan (20+ HTTP 404s in 60s)</description>
+    <mitre>
+      <id>T1595.001</id>
+    </mitre>
+  </rule>
+</group>
