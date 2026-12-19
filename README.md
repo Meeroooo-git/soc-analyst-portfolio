@@ -11,12 +11,12 @@ A curated portfolio of hands-on security operations work, SIEM deployment docume
 | Section | Focus Area | Status |
 | :--- | :--- | :--- |
 | [01-home-lab](./01-home-lab/README.md) | Enterprise-Inspired Wazuh SIEM Deployment & Alert Triage | ✅ Live |
-| 02-detection-rules | Custom Wazuh XML, Splunk SPL & Sentinel KQL Rules | 🚧 Coming Soon |
-| 03-investigation-reports | Simulated Alert Investigations & Findings | 🚧 Coming Soon |
-| 04-log-analysis | Auth, System & Network Log Breakdowns | 🚧 Coming Soon |
-| 05-phishing-analysis | Email Header Analysis & IOC Extraction | 🚧 Coming Soon |
-| 06-incident-response-case-studies | End-to-End IR Scenarios & Containment | 🚧 Coming Soon |
-| 07-detection-playbooks | Repeatable Tier-1 Triage & Escalation SOPs | 🚧 Coming Soon |
+| [02-detection-rules](./02-detection-rules/README.md) | Custom Wazuh XML, Splunk SPL & Sentinel KQL Rules | ✅ Live |
+| [03-investigation-reports](./03-investigation-reports/README.md) | Simulated Alert Investigations & Findings | ✅ Live |
+| [04-log-analysis](./04-log-analysis/README.md) | Auth, System & Network Log Breakdowns | ✅ Live |
+| [05-phishing-analysis](./05-phishing-analysis/README.md) | Email Header Analysis & IOC Extraction | ✅ Live |
+| [06-incident-response-case-studies](./06-incident-response-case-studies/README.md) | End-to-End IR Scenarios & Containment | ✅ Live |
+| [07-detection-playbooks](./07-detection-playbooks/README.md) | Repeatable Tier-1 Triage & Escalation SOPs | ✅ Live |
 
 ## ⚠️ Disclaimer
 All architectures, workflows, and logs in this repository are **sanitized, anonymized, or simulated**. No real organizational data, internal IPs, credentials, or sensitive information is included.
