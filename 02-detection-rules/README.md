@@ -1,6 +1,7 @@
 # 02 — SIEM Detection Rules
 
 Cross-platform detection rules mapped to **MITRE ATT&CK**. Each detection is implemented in **Wazuh XML**, **Splunk SPL**, and **Microsoft Sentinel KQL** to demonstrate vendor-agnostic detection logic.
+I took 3 common threats—SSH brute-forcing, web/API scanning, and critical file changes—and wrote the detection logic for all three across Wazuh XML, Splunk SPL, and Microsoft Sentinel KQL, mapped to MITRE ATT&CK.
 
 ## Rule Index
 | ID | Detection Name | MITRE ATT&CK | Wazuh XML | Splunk SPL | Sentinel KQL |
