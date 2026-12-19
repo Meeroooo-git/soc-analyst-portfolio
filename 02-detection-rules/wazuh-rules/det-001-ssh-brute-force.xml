@@ -1,1 +1,13 @@
 
+<!-- DET-001: SSH Brute-Force Attempt (T1110.001) -->
+<!-- Triggers Level 10 when 5+ failed SSH logins occur from the same IP within 60 seconds -->
+<group name="local,sshd,authentication_failures,">
+  <rule id="100101" level="10" frequency="5" timeframe="60">
+    <if_matched_sid>5760</if_matched_sid>
+    <same_source_ip />
+    <description>Custom: SSH brute-force attempt (5+ failures in 60s from same IP)</description>
+    <mitre>
+      <id>T1110.001</id>
+    </mitre>
+  </rule>
+</group>
