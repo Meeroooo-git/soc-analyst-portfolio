@@ -1,46 +1,22 @@
-# SOC Analyst Portfolio
+# 🛡️ SOC Analyst Portfolio
 
-A practical portfolio demonstrating detection engineering, investigation, log analysis, phishing triage, incident response, and security operations workflows.
+A curated portfolio of hands-on security operations work, SIEM deployment documentation, alert triage workflows, and detection artifacts.
 
-> **Scope:** Examples use sanitized, simulated data and are for defensive training purposes.
+## 🧰 Core Tools & Focus Areas
+* **SIEM & Monitoring:** Wazuh (GCP & Lab Deployments), Alert Tuning, False-Positive Triage
+* **Compliance & Risk:** PCI-DSS Alignment, Central Bank Cybersecurity Controls, Risk Register Mapping
+* **Security Operations:** Incident Triage, Log Analysis, Vulnerability Assessment
 
-## Executive summary
+## 📂 Portfolio Index
+| Section | Focus Area | Status |
+| :--- | :--- | :--- |
+| [01-home-lab](./01-home-lab/README.md) | Enterprise-Inspired Wazuh SIEM Deployment & Alert Triage | ✅ Live |
+| 02-detection-rules | Custom Wazuh XML, Splunk SPL & Sentinel KQL Rules | 🚧 Coming Soon |
+| 03-investigation-reports | Simulated Alert Investigations & Findings | 🚧 Coming Soon |
+| 04-log-analysis | Auth, System & Network Log Breakdowns | 🚧 Coming Soon |
+| 05-phishing-analysis | Email Header Analysis & IOC Extraction | 🚧 Coming Soon |
+| 06-incident-response-case-studies | End-to-End IR Scenarios & Containment | 🚧 Coming Soon |
+| 07-detection-playbooks | Repeatable Tier-1 Triage & Escalation SOPs | 🚧 Coming Soon |
 
-This portfolio shows how to move from telemetry collection to a defensible security decision:
-
-1. **Collect:** Centralize endpoint, authentication, network, and application telemetry.
-2. **Detect:** Build and translate detections across Wazuh, Splunk SPL, and Microsoft Sentinel KQL.
-3. **Investigate:** Establish scope, timeline, evidence, and likely root cause.
-4. **Respond:** Contain risk, preserve evidence, eradicate threats, and document recovery.
-5. **Improve:** Feed findings back into rules, controls, and operational playbooks.
-
-## Skills matrix
-
-| Capability | Evidence in this portfolio |
-|---|---|
-| SIEM operations | Wazuh deployment, detection rule translation, SPL and KQL |
-| Endpoint security | Windows authentication anomaly analysis and Wazuh agent notes |
-| Threat detection | Brute-force, web scanning, credential harvesting, and privilege escalation |
-| Incident investigation | SSH brute-force report and suspicious web scan report |
-| Email security | Phishing triage and credential-harvest analysis |
-| Incident response | Containment, eradication, recovery, and lessons-learned case study |
-| Process discipline | Repeatable triage playbooks and documented evidence handling |
-
-## Portfolio index
-
-| Section | Focus |
-|---|---|
-| [01 - Home Lab](01-home-lab/README.md) | Lab architecture, tools, and deployment |
-| [02 - Detection Rules](02-detection-rules/README.md) | ATT&CK-mapped detections and SIEM translations |
-| [03 - Investigation Reports](03-investigation-reports/README.md) | Alert-to-evidence investigation write-ups |
-| [04 - Log Analysis](04-log-analysis/README.md) | Authentication and endpoint log analysis |
-| [05 - Phishing Analysis](05-phishing-analysis/README.md) | Mail, URL, attachment, and identity triage |
-| [06 - Incident Response](06-incident-response-case-studies/README.md) | Full lifecycle response case studies |
-| [07 - Detection Playbooks](07-detection-playbooks/README.md) | Operational response procedures |
-
-## Recommended review order
-
-1. Start with the [home lab](01-home-lab/README.md).
-2. Review the [detection index](02-detection-rules/README.md).
-3. Follow an [SSH brute-force investigation](03-investigation-reports/01-brute-force-ssh.md).
-4. Compare the [brute-force playbook](07-detection-playbooks/playbook-brute-force.md) with its investigation.
+## ⚠️ Disclaimer
+All architectures, workflows, and logs in this repository are **sanitized, anonymized, or simulated**. No real organizational data, internal IPs, credentials, or sensitive information is included.
