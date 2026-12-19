@@ -1,1 +1,8 @@
 
+// DET-001: SSH Brute-Force Attempt (T1110.001)
+// Detects 5+ failed SSH logins from the same source IP within a 1-minute window
+index=linux sourcetype=linux_secure "Failed password"
+| bin _time span=1m
+| stats count values(user) as target_users by src_ip, host, _time
+| where count >= 5
+| sort - count
