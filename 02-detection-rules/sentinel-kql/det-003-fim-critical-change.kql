@@ -1,1 +1,8 @@
 
+// DET-003: Critical File Integrity Change (T1565.001)
+// Flags modifications to sensitive SSH, account, or web backend files
+Event
+| where Source == "Microsoft-Windows-Eventlog" or EventLog == "Security"
+| where RenderedDescription has_any ("/etc/ssh/sshd_config", "/etc/passwd", "/var/www/")
+| project TimeGenerated, Computer, Account, RenderedDescription
+| order by TimeGenerated desc
